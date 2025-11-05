@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Polityka Prywatności & Regulamin — [[Nazwa Twojego Bota]]</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--text:#e6eef6}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#071125 0%,#081827 100%);color:var(--text);margin:0;padding:24px}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+    .logo{width:56px;height:56px;background:var(--card);display:flex;align-items:center;justify-content:center;border-radius:12px;font-weight:700;color:var(--accent)}
+    h1{margin:0;font-size:20px}
+    nav{margin:16px 0;display:flex;gap:12px;flex-wrap:wrap}
+    a.btn{background:var(--card);padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;border:1px solid rgba(255,255,255,0.03)}
+    section.card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;margin-bottom:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h2{margin-top:0;color:var(--accent)}
+    p,ul{line-height:1.5;color:var(--text);font-size:15px}
+    code{background:#0b2230;padding:2px 6px;border-radius:6px;color:#8ce7f0}
+    footer{font-size:13px;color:#9fb6c2;margin-top:10px}
+    .small{font-size:13px;color:#9fb6c2}
+    pre{white-space:pre-wrap}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">BOT</div>
+      <div>
+        <h1>Polityka Prywatności & Regulamin</h1>
+        <div class="small">Dla aplikacji: <strong>[[Nazwa Twojego Bota]]</strong></div>
+      </div>
+    </header>
+
+    <nav>
+      <a class="btn" href="#privacy">Polityka prywatności</a>
+      <a class="btn" href="#terms">Regulamin</a>
+      <a class="btn" href="#contact">Kontakt</a>
+    </nav>
+
+    <section id="privacy" class="card">
+      <h2>Polityka prywatności</h2>
+      <p>Data wejścia w życie: <strong>[[DD.MM.RRRR]]</strong></p>
+
+      <h3>1. Administrator danych</h3>
+      <p>Administratorem danych osobowych jest: <strong>[[Twoje imię / nazwa firmy]]</strong>, adres: <strong>[[adres]]</strong>, e-mail: <code>[[email@example.com]]</code>.</p>
+
+      <h3>2. Zakres i cel przetwarzania</h3>
+      <ul>
+        <li>Bot zbiera i przetwarza minimalne dane potrzebne do działania funkcji (np. ID użytkownika Discord, tagi, opcjonalne dane profilowe przesyłane przez użytkownika).</li>
+        <li>Dane są przetwarzane w celach: świadczenia usług bota, diagnostyki błędów, komunikacji z użytkownikiem, spełnienia wymogów prawnych.</li>
+      </ul>
+
+      <h3>3. Podstawy prawne</h3>
+      <p>Przetwarzanie opiera się na:</p>
+      <ul>
+        <li>zgodzie użytkownika (jeśli dotyczy),</li>
+        <li>niezbędności do wykonania usługi (działania bota),</li>
+        <li>wypełnieniu obowiązków prawnych.</li>
+      </ul>
+
+      <h3>4. Udostępnianie danych</h3>
+      <p>Dane mogą być przekazywane wyłącznie zaufanym podwykonawcom (np. usługodawcy hostingu, provider logów). Nie sprzedajemy danych osobowych.</p>
+
+      <h3>5. Okres przechowywania</h3>
+      <p>Dane są przechowywane przez okres niezbędny do realizacji celu, standardowo: <strong>[[np. 12 miesięcy]]</strong> od ostatniej interakcji, chyba że przepisy prawa wymagają dłuższego okresu.</p>
+
+      <h3>6. Prawa użytkownika</h3>
+      <p>Użytkownik ma prawo do żądania dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz wniesienia sprzeciwu. Kontakt: <code>[[email@example.com]]</code>.</p>
+
+      <h3>7. Pliki logów i cookies</h3>
+      <p>Bot gromadzi podstawowe logi (błędy, komendy). Nie używamy plików cookies po stronie Discord — jeśli masz stronę WWW powiązaną z projektem, podaj tu politykę cookies.</p>
+
+      <h3>8. Bezpieczeństwo</h3>
+      <p>Stosujemy techniczne i organizacyjne środki zabezpieczeń (szyfrowanie połączeń, ograniczenia dostępu), by chronić dane przed nieuprawnionym dostępem.</p>
+
+      <h3>9. Zmiany w polityce</h3>
+      <p>Wszelkie zmiany będą publikowane na tej stronie z podaniem daty wejścia w życie.</p>
+    </section>
+
+    <section id="terms" class="card">
+      <h2>Regulamin / Warunki korzystania</h2>
+      <p>Data wejścia w życie: <strong>[[DD.MM.RRRR]]</strong></p>
+
+      <h3>1. Postanowienia ogólne</h3>
+      <ul>
+        <li>1.1. Niniejszy regulamin określa zasady korzystania z bota <strong>[[Nazwa Twojego Bota]]</strong> działającego na platformie Discord.</li>
+        <li>1.2. Korzystanie z bota jest równoznaczne z akceptacją regulaminu.</li>
+      </ul>
+
+      <h3>2. Zakres funkcji</h3>
+      <p>Bot oferuje funkcje: [[wymień funkcje — np. muzyka, komendy administracyjne, powiadomienia]]. Administrator zastrzega sobie prawo do modyfikacji funkcji.</p>
+
+      <h3>3. Obowiązki użytkownika</h3>
+      <ul>
+        <li>3.1. Użytkownik zobowiązuje się do korzystania z bota w sposób zgodny z prawem i regulaminem Discord.</li>
+        <li>3.2. Zabronione jest używanie bota do działalności nielegalnej, nadużyć, spamowania, łamania praw osób trzecich.</li>
+      </ul>
+
+      <h3>4. Ograniczenie odpowiedzialności</h3>
+      <p>Bot jest dostarczany „tak jak jest”. Administrator nie ponosi odpowiedzialności za szkody wynikłe z korzystania z bota, w tym utraty danych czy przerw w działaniu.</p>
+
+      <h3>5. Zawieszenie i blokada</h3>
+      <p>Administrator może zablokować lub zawiesić dostęp użytkownika w przypadku naruszenia regulaminu.</p>
+
+      <h3>6. Zmiany regulaminu</h3>
+      <p>Regulamin może ulec zmianie — nowe wersje będą publikowane na tej stronie. Dalsze korzystanie z bota po wejściu zmian oznacza akceptację zmian.</p>
+
+      <h3>7. Rozwiązywanie sporów</h3>
+      <p>W przypadku sporów właściwym sądem będzie sąd powszechny właściwy dla siedziby administratora (chyba że obowiązujące prawo stanowi inaczej).</p>
+
+      <h3>8. Kontakt</h3>
+      <p>Wszelkie pytania związane z regulaminem i polityką prywatności proszę kierować na: <code>[[email@example.com]]</code>.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Kontakt</h2>
+      <p>Administrator: <strong>[[Twoje imię / nazwa]]</strong></p>
+      <p>Email: <code>[[email@example.com]]</code></p>
+      <p>Strona projektu / repozytorium: <a href="[[https://github.com/...]]" target="_blank" style="color:var(--accent)">[[link do repo]]</a></p>
+    </section>
+
+    <footer>
+      <div>Uwaga: powyższy tekst jest szablonem i wymaga dostosowania do specyfiki aplikacji. W razie wątpliwości skonsultuj treść z prawnikiem.</div>
+    </footer>
+  </div>
+</body>
+</html>
